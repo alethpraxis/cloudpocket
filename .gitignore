@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.venv/
+.data/
+.aws-sam/
+__pycache__/
+.pytest_cache/
+.env
